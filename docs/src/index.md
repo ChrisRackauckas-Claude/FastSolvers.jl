@@ -28,7 +28,7 @@ For better or worse, all numerical methods that have complexity $\mathcal{O}(N^{
  - Machine learning solvers
  - ...
 
- For a detailled collection for fast solver methods see the nice compendium of papers referenced by [Owhadi](https://arxiv.org/abs/1503.03467). There are different packages in the Julia ecosystem that service these methods. We will try to wrap all of them here in the future.
+ For a detailed collection for fast solver methods see the nice compendium of papers referenced by [Owhadi](https://arxiv.org/abs/1503.03467). There are different packages in the Julia ecosystem that service these methods. We will try to wrap all of them here in the future.
 
  --- 
 
