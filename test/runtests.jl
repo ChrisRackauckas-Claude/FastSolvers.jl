@@ -5,6 +5,14 @@ using QuasiMonteCarlo
 using SparseArrays: spzeros
 using NonlinearSolve: NonlinearLeastSquaresProblem, solve
 
+@testset "Public API" begin
+    @test all(name -> isdefined(FastSolvers, name), names(FastSolvers))
+    @test BVP() isa FastSolvers.BVPSolver
+    @test IVP() isa FastSolvers.IVPSolver
+    @test_throws MethodError SquaredExponentialKernel("1.0")
+    @test_throws MethodError Matern52Kernel("1.0", "2.0")
+end
+
 @testset "RKHS kernels" begin
     include("kernels/interface.jl")
     include("kernels/derivatives.jl")
